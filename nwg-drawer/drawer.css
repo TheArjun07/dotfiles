@@ -1,0 +1,44 @@
+window {
+    background-color: rgba(0, 0, 0, 0.45);
+    color: #F5F0E8;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+entry {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #F5F0E8;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+button, image {
+    background: none;
+    border: none;
+    color: #F5F0E8;
+}
+
+button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+}
+
+#category-button {
+    margin: 0 10px 0 10px;
+}
+
+#pinned-box {
+    padding-bottom: 5px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+#files-box {
+    padding: 5px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 15px;
+}
+
+#math-label {
+    font-weight: 500;
+    font-size: 16px;
+}

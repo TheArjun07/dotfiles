@@ -1,0 +1,35 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 30,
+    "spacing": 6,
+    "modules-left": ["hyprland/workspaces"],
+    "modules-center": ["clock"],
+    "modules-right": ["tray", "pulseaudio", "network", "cpu", "memory"],
+    "hyprland/workspaces": {
+        "format": "{icon}",
+        "format-icons": {
+            "1": "I", "2": "II", "3": "III", "4": "IV", "5": "V"
+        },
+        "active-only": true
+    },
+    "clock": {
+        "format": "{:%H:%M — %a %d %b}",
+        "tooltip": false
+    },
+    "tray": {
+        "spacing": 8,
+        "show-passive-items": false
+    },
+    "cpu": { "format": "CPU {usage}%" },
+    "memory": { "format": "MEM {}%" },
+    "network": {
+        "format-wifi": "WIFI {signalStrength}%",
+        "format-disconnected": "OFFLINE"
+    },
+    "pulseaudio": {
+        "format": "VOL {volume}%",
+        "format-muted": "MUTED",
+        "on-click": "pavucontrol"
+    }
+}
